@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">shaw-baobao's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 65, Total Commits  : 3481, Total PRs: 403, Total Issues: 1, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 65, Total Commits  : 3489, Total PRs: 403, Total Issues: 1, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.10395533041108;
+        stroke-dashoffset: 90.0832102520868;
       }
     }
   
